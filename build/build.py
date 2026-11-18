@@ -78,6 +78,7 @@ LEGAL = [('privacy.html', 'privacy', '/privacy'), ('terms.html', 'terms', '/term
 
 PAGES = [
     ('index.html', 'home', '/'),
+    ('content.html', 'content', '/content'),
     ('media.html', 'media', '/media'),
     ('studio.html', 'studio', '/studio'),
     ('photography.html', 'photography', '/photography'),

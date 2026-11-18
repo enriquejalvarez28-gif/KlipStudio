@@ -1,4 +1,282 @@
 {
+  "content": {
+    "title": "Content Creation in Fort Lauderdale — In Studio or On Location | KLIP",
+    "description": "KLIP makes the content your marketing runs on: short-form video, podcasts, ad creative, photography and brand assets. One shoot day a month, in our Fort Lauderdale studio or on location at your business.",
+    "blocks": [
+      {
+        "type": "pagehero",
+        "image": "img/work2.jpg",
+        "imageAlt": "A KLIP crew filming a client on a content shoot",
+        "eyebrow": "Klip Content",
+        "headline": [
+          "Someone Has To",
+          "Make The Content"
+        ],
+        "body": "Every ad, every post, every page needs something to show. We plan it, shoot it, edit it and hand it back ready to publish — in our Fort Lauderdale studio or on location at your business. Same team, every month.",
+        "ctas": [
+          {
+            "label": "Book A Marketing Call",
+            "consult": true,
+            "mobileLabel": "Let’s Talk"
+          },
+          {
+            "label": "See The Work",
+            "href": "work.html"
+          }
+        ]
+      },
+      {
+        "type": "editorial",
+        "id": "what-we-make",
+        "eyebrow": "What We Make",
+        "headline": [
+          "One Shoot Day.",
+          "Everything You Publish"
+        ],
+        "body": "A month of content comes out of one session. Here is what that session turns into.",
+        "items": [
+          {
+            "icon": "camera",
+            "title": "Short-Form Video",
+            "outcome": "Stay in the feed",
+            "featured": true,
+            "text": "Vertical clips for Reels, TikTok and Shorts — cut from the same session, captioned and ready to post."
+          },
+          {
+            "icon": "mic",
+            "title": "Podcasts + Long-Form",
+            "outcome": "Build authority",
+            "featured": false,
+            "text": "Full multicam episodes, edited, plus the clips that come out of every one of them."
+          },
+          {
+            "icon": "screen",
+            "title": "Ad Creative",
+            "outcome": "Feed the ads",
+            "featured": true,
+            "text": "Creative built to be tested — several hooks and several cuts, so whoever runs your ads has something to work with."
+          },
+          {
+            "icon": "light",
+            "title": "Photography",
+            "outcome": "Look the part",
+            "featured": false,
+            "text": "Headshots, team, product and lifestyle images — the library your website, profiles and decks run on."
+          },
+          {
+            "icon": "doc",
+            "title": "Captions + Scripts",
+            "outcome": "Say it right",
+            "featured": false,
+            "text": "The words that go with the footage: hooks, captions, scripts and the page copy underneath them."
+          },
+          {
+            "icon": "badge",
+            "title": "Brand Assets",
+            "outcome": "Be recognized",
+            "featured": false,
+            "text": "Logo, colour, type and templates, so everything you publish looks like it came from the same company."
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "reverse": false,
+        "image": "img/location.jpg",
+        "imageAlt": "A KLIP videographer filming a client on location at their business",
+        "eyebrow": "In Studio Or At Yours",
+        "headline": [
+          "We Come",
+          "To You"
+        ],
+        "body": "Not everything should be shot against a backdrop. Your practice, your office, your job site, your event — our crew brings the same cameras and the same lighting to you, shoots on location, and edits it back here. Fort Lauderdale and across South Florida.",
+        "ctas": [
+          {
+            "label": "Talk About An On-Location Shoot",
+            "consult": true,
+            "mobileLabel": "Book On-Location"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "eyebrow": "How A Month Runs",
+        "headline": [
+          "Four Steps.",
+          "You Show Up Once"
+        ],
+        "items": [
+          {
+            "title": "Plan",
+            "text": "We agree what you want to be known for, and exactly what we are making — before anyone picks up a camera."
+          },
+          {
+            "title": "Shoot",
+            "text": "One day, in the studio or at your place. We direct it. You do not have to know what to do on camera."
+          },
+          {
+            "title": "Edit",
+            "text": "Cut, captioned, colour and sound, handled in house. Nothing waits on an outside freelancer."
+          },
+          {
+            "title": "Deliver",
+            "text": "Everything lands in your folder, labelled and ready to publish — or we publish it for you."
+          }
+        ]
+      },
+      {
+        "type": "duo",
+        "id": "ways",
+        "eyebrow": "Two Ways In",
+        "headline": [
+          "Start Small,",
+          "Or Go Monthly"
+        ],
+        "panels": [
+          {
+            "eyebrow": "Ongoing",
+            "title": "Monthly Content Partner",
+            "text": "A shoot day every month and a steady stream of content from it. The same crew learns your business, so each month is faster and better than the last.",
+            "image": "img/klip-podcast-session.jpg",
+            "imageAlt": "A KLIP crew recording a client session in the studio",
+            "cta": {
+              "label": "Book A Marketing Call",
+              "consult": true
+            },
+            "points": [
+              {
+                "label": "A planned shoot day every month",
+                "verified": true
+              },
+              {
+                "label": "In our studio or on location at your business",
+                "verified": true
+              },
+              {
+                "label": "Video, clips, photography and captions from one session",
+                "verified": true
+              },
+              {
+                "label": "Editing handled in house",
+                "verified": true
+              },
+              {
+                "label": "Brand templates so it all looks like you",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "eyebrow": "One-Off",
+            "title": "Start With One Shoot",
+            "text": "Not ready to commit to a month? Start with a single content day and see what comes out of it. Most clients go monthly after the first one.",
+            "image": "img/klip-photographer-shooting-wide.jpg",
+            "imageAlt": "A KLIP photographer shooting a client portrait",
+            "cta": {
+              "label": "Talk About One Shoot",
+              "consult": true
+            },
+            "points": [
+              {
+                "label": "One session, in studio or on location",
+                "verified": true
+              },
+              {
+                "label": "Edited video and stills delivered",
+                "verified": true
+              },
+              {
+                "label": "No monthly commitment",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "reverse": true,
+        "image": "img/klip-editing-suite.jpg",
+        "imageAlt": "The KLIP editing suite",
+        "eyebrow": "Why KLIP",
+        "headline": [
+          "The Studio Is",
+          "Already Ours"
+        ],
+        "body": "Most agencies subcontract the filming. Most freelancers cannot keep up the volume. We own the rooms, the cameras and the edit suite, and we have run content for over a hundred businesses out of them — so production is not the part that slows your marketing down.",
+        "ctas": [
+          {
+            "label": "See The Work",
+            "href": "work.html"
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "id": "content-industries",
+        "ratio": "portrait",
+        "eyebrow": "Who We Make It For",
+        "headline": [
+          "Built Around",
+          "Your Business"
+        ],
+        "body": "The plan changes with the industry. A chiropractor, an attorney and a creator do not need the same month of content.",
+        "items": [
+          {
+            "image": "img/ind1.jpg",
+            "title": "Medical + Wellness",
+            "sub": "Med spas · Doctors · Dentists · Chiropractors",
+            "consult": true
+          },
+          {
+            "image": "img/ind2.jpg",
+            "title": "Legal",
+            "sub": "Attorneys · Law firms · Legal professionals",
+            "consult": true
+          },
+          {
+            "image": "img/ind3.jpg",
+            "title": "Real Estate + Mortgage",
+            "sub": "Realtors · Brokers · Developers · Lending",
+            "consult": true
+          },
+          {
+            "image": "img/ind-creators.jpg",
+            "title": "Creators + Commerce",
+            "sub": "Creators · UGC · TikTok Shop · E-commerce",
+            "consult": true
+          },
+          {
+            "image": "img/ind5.jpg",
+            "title": "Fitness + Sports",
+            "sub": "Gyms · Trainers · Teams · Sports businesses",
+            "consult": true
+          },
+          {
+            "image": "img/ind6.jpg",
+            "title": "Professional Services",
+            "sub": "Accountants · Consultants · Financial pros",
+            "consult": true
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "eyebrow": "Ready When You Are",
+        "headline": "Let’s Talk Content",
+        "ctas": [
+          {
+            "label": "Book A Marketing Call",
+            "consult": true
+          },
+          {
+            "label": "Tour The Studio",
+            "booking": "studioTour"
+          }
+        ]
+      }
+    ]
+  },
   "media": {
     "title": "Klip Media — Digital Marketing in South Florida | KLIP",
     "description": "Klip Media is KLIP's marketing division: Google Ads, Meta Ads, SEO, GEO and AI search, social media, branding, website design, AI solutions and content strategy.",

@@ -2164,6 +2164,20 @@ collections:
     label: Page content
     file: data/pages.json
     fields:
+    - name: content
+      label: Content page
+      widget: object
+      fields:
+      - name: title
+        label: Browser title
+        widget: string
+      - name: description
+        label: Search description
+        widget: text
+      - name: blocks
+        label: blocks
+        widget: hidden
+      hint: The content-creation flagship. Every button here opens the free marketing call — no prices live on this page on purpose.
     - name: media
       label: Media page
       widget: object

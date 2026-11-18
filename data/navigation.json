@@ -7,6 +7,10 @@
         "mobileOnly": true
       },
       {
+        "label": "Content",
+        "href": "content.html"
+      },
+      {
         "label": "Media",
         "href": "media.html"
       },
@@ -43,6 +47,10 @@
   },
   "footer": {
     "links": [
+      {
+        "label": "Content",
+        "href": "content.html"
+      },
       {
         "label": "Media",
         "href": "media.html"
