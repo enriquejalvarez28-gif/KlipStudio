@@ -1044,7 +1044,7 @@ collections:
               Jumps straight to one service. Leave blank when Category ID
               is set, or the customer never sees the other options.
         - name: podcastSelfService
-          label: Podcast — Self-Service ($179)
+          label: Podcast — Self-Service ($189)
           widget: object
           fields:
           - name: title
