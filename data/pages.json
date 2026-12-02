@@ -921,7 +921,7 @@
       {
         "type": "notePanel",
         "id": "bundle-600",
-        "offered": true,
+        "offered": false,
         "title": "Four sessions, $600",
         "text": "Four one-hour self-direct sessions in the Klip Room for $600 instead of $756. Paid up front, sessions expire 30 days from purchase. First time at Klip? Add the $25 setup and walkthrough on your first booking. Offer ends November 30.",
         "cta": {
