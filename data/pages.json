@@ -919,15 +919,34 @@
         "source": "levels"
       },
       {
-        "type": "notePanel",
+        "type": "offerBand",
         "id": "bundle-600",
-        "offered": false,
-        "title": "Four sessions, $600",
-        "text": "Four one-hour self-direct sessions in the Klip Room for $600 instead of $756. Paid up front, sessions expire 30 days from purchase. First time at Klip? Add the $25 setup and walkthrough on your first booking. Offer ends November 30.",
+        "offered": true,
+        "flag": "Limited time",
+        "deadline": "Offer ends December 31",
+        "price": "$150",
+        "unit": "per session",
+        "headline": [
+          "Four self-service hours",
+          "in the Klip Room"
+        ],
+        "rows": [
+          {
+            "label": "Four sessions, paid up front",
+            "value": "$600"
+          },
+          {
+            "label": "Booked by the hour",
+            "was": "$756",
+            "note": "4 \u00d7 $189"
+          }
+        ],
+        "save": "Save $156",
         "cta": {
           "label": "Buy the 4-session bundle",
           "href": "https://theklipstudio.simplybook.me/v2/packages/"
-        }
+        },
+        "fine": "Self-service sessions in the Klip Room, 1 to 2 people. Sessions expire 30 days from purchase."
       },
       {
         "type": "rooms",

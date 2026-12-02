@@ -1042,11 +1042,58 @@ def cta(b, D):
                ctas(b.get('ctas') or [C.get('primaryCta'), C.get('secondaryCta')])))
 
 
+def offer_band(b, D):
+    """A limited-time offer given weight of its own.
+
+    This was a notePanel - the lowest of the five card weights - and
+    assign_modes then promoted that white note card onto a charcoal
+    band, so a $600 package read as an empty red stripe with a footnote
+    sitting on it. Here the unit price carries the hierarchy, the
+    compare-at and the saving sit beside it, and the end date is stated
+    rather than implied. See OFFER BAND in klip.css.
+
+    sec--keep: this block has already decided its own mode, so the
+    global rhythm rule must not reassign it. Hidden until offered, so
+    an expired promotion is switched off rather than deleted.
+    """
+    if not b.get('offered'):
+        return ''
+    rows = ''
+    for r in (b.get('rows') or []):
+        val = ('<s>%s</s>' % esc(r['was'])) if r.get('was') else esc(r.get('value', ''))
+        note = ('<em>%s</em>' % esc(r['note'])) if r.get('note') else ''
+        rows += ('<div class="offer-row"><dt>%s</dt><dd>%s%s</dd></div>'
+                 % (esc(r.get('label', '')), val, note))
+    flag = ''
+    if b.get('flag') or b.get('deadline'):
+        flag = ('<p class="offer-flag">%s%s</p>'
+                % (('<span>%s</span>' % esc(b['flag'])) if b.get('flag') else '',
+                   esc(b.get('deadline', ''))))
+    return ('<section class="sec sec--keep offer-sec"%s><div class="wrap">'
+            '<div class="offer rv">'
+            '<div class="offer-lead">%s'
+            '<p class="offer-price"><span class="offer-num">%s</span>'
+            '<span class="offer-unit">%s</span></p>'
+            '<h2 class="offer-h">%s<span class="dot">.</span></h2></div>'
+            '<div class="offer-terms"><dl class="offer-math">%s</dl>%s%s%s</div>'
+            '</div></div></section>'
+            % (' id="%s"' % esc(b['id']) if b.get('id') else '',
+               flag,
+               esc(b.get('price', '')),
+               esc(b.get('unit', '')),
+               lines(b.get('headline')),
+               rows,
+               ('<p class="offer-save">%s</p>' % esc(b['save'])) if b.get('save') else '',
+               btn(b.get('cta'), 'btn--solid') if b.get('cta') else '',
+               ('<p class="offer-fine">%s</p>' % esc(b['fine'])) if b.get('fine') else ''))
+
+
 BLOCKS = {'pagehero': pagehero, 'editorial': editorial, 'split': split, 'cards': cards,
           'rooms': rooms, 'portfolio': portfolio, 'steps': steps, 'facts': facts,
           'clips': clips, 'visibility': visibility, 'cta': cta,
           'faq': faq, 'duo': duo, 'photographers': photographers,
           'tiers': tiers, 'checklist': checklist, 'notePanel': note_panel,
+          'offerBand': offer_band,
           'serviceDepth': service_depth, 'reviews': reviews}
 
 
