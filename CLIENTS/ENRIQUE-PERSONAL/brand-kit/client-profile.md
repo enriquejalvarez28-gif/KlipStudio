@@ -8,3 +8,4 @@
 - Visual direction (v3, Enrique chose this look for the New Year post 2027-01-01): real photos of Enrique in black and white, black lower area, large white Schibsted Grotesk, few words. Rejected: illustrated concepts, black/Inter/coral type-only, 3D house. Content must cover lending as well as real estate.
 - Photos: 16 studio portraits (blazer and black T-shirt), supplied 2027-01-01. Stored privately in the claude.ai artifact "Enrique photo library" (slug 3d89090f-9a2f-493b-b44b-d67da98ca776), each labeled with its best use. This repository is public: do not commit the photos.
 - On-image copy: do not use "Realtor and loan officer" as a line; Enrique finds it tacky. Name the services instead: buying, selling, renting, refinancing.
+- Photos: Enrique prefers the blazer shots; rejected the black T-shirt shots for the loan limit carousel (2027-01-01).
