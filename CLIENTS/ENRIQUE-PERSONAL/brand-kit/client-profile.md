@@ -9,3 +9,7 @@
 - Photos: 16 studio portraits (blazer and black T-shirt), supplied 2027-01-01. Stored privately in the claude.ai artifact "Enrique photo library" (slug 3d89090f-9a2f-493b-b44b-d67da98ca776), each labeled with its best use. This repository is public: do not commit the photos.
 - On-image copy: do not use "Realtor and loan officer" as a line; Enrique finds it tacky. Name the services instead: buying, selling, renting, refinancing.
 - Photos: Enrique prefers the blazer shots; rejected the black T-shirt shots for the loan limit carousel (2027-01-01).
+- From sentripointlending.com (checked 2027-01-02): offers FHA, conventional, VA, jumbo, USDA, reverse, DSCR, bank statement, P&L, foreign national and down payment assistance. Commercial loans are not listed. Company licensed in FL, GA, TX.
+- Experience is inconsistent: Enrique says 7 years, older profile 9+, SentriPoint bio 15+. Confirm one number before using it.
+- Two published reviews name Enrique: Emmanuel Bernal and Don Fallenbaum (sentripointlending.com/reviews/).
+- Bio copy: direct, broad (homes, condos, commercial). Rejected "like a friend would".
