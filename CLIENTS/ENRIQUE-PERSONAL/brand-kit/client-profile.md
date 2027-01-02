@@ -10,6 +10,6 @@
 - On-image copy: do not use "Realtor and loan officer" as a line; Enrique finds it tacky. Name the services instead: buying, selling, renting, refinancing.
 - Photos: Enrique prefers the blazer shots; rejected the black T-shirt shots for the loan limit carousel (2027-01-01).
 - From sentripointlending.com (checked 2027-01-02): offers FHA, conventional, VA, jumbo, USDA, reverse, DSCR, bank statement, P&L, foreign national and down payment assistance. Commercial loans are not listed. Company licensed in FL, GA, TX.
-- Experience is inconsistent: Enrique says 7 years, older profile 9+, SentriPoint bio 15+. Confirm one number before using it.
+- Experience (confirmed by Enrique 2027-01-02): 10+ years total, 7 in the mainland US and 3 in Puerto Rico. Use "10+ years". SentriPoint bio says 15+ and needs correcting. Hard money is not on the SentriPoint list, confirm before advertising.
 - Two published reviews name Enrique: Emmanuel Bernal and Don Fallenbaum (sentripointlending.com/reviews/).
 - Bio copy: direct, broad (homes, condos, commercial). Rejected "like a friend would".
